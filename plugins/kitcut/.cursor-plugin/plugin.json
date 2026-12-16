@@ -1,0 +1,13 @@
+{
+  "name": "kitcut",
+  "version": "1.0.0",
+  "description": "Make animated videos from an idea: explainers, cartoons, stories and product videos, narrated and scored.",
+  "author": {
+    "name": "Botmakers LLC",
+    "email": "hello@kitcut.ai"
+  },
+  "homepage": "https://kitcut.ai",
+  "repository": "https://github.com/Instafill/kitcut-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png"
+}

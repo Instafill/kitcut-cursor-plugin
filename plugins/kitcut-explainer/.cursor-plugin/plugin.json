@@ -1,0 +1,13 @@
+{
+  "name": "kitcut-explainer",
+  "version": "1.0.0",
+  "description": "Turn a topic into a short narrated, illustrated explainer video, outlined for you to approve first.",
+  "author": {
+    "name": "Botmakers LLC",
+    "email": "hello@kitcut.ai"
+  },
+  "homepage": "https://kitcut.ai",
+  "repository": "https://github.com/Instafill/kitcut-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png"
+}

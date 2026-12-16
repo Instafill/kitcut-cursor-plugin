@@ -1,0 +1,19 @@
+{
+  "name": "kitcut",
+  "owner": {
+    "name": "Botmakers LLC",
+    "email": "hello@kitcut.ai"
+  },
+  "plugins": [
+    {
+      "name": "kitcut",
+      "source": "plugins/kitcut",
+      "description": "Make animated videos from an idea: explainers, cartoons, stories and product videos, narrated and scored."
+    },
+    {
+      "name": "kitcut-explainer",
+      "source": "plugins/kitcut-explainer",
+      "description": "Turn a topic into a short narrated, illustrated explainer video, outlined for you to approve first."
+    }
+  ]
+}
